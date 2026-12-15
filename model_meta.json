@@ -1,0 +1,39 @@
+{
+  "features": [
+    "no_of_dependents",
+    "education",
+    "self_employed",
+    "income_annum",
+    "loan_amount",
+    "loan_term",
+    "cibil_score",
+    "residential_assets_value",
+    "commercial_assets_value",
+    "luxury_assets_value",
+    "bank_asset_value"
+  ],
+  "feature_importances": {
+    "no_of_dependents": 0.006507605311675939,
+    "education": 0.0017375613348941368,
+    "self_employed": 0.0017685977289410293,
+    "income_annum": 0.015525419200760032,
+    "loan_amount": 0.026376397524447127,
+    "loan_term": 0.06351569006903125,
+    "cibil_score": 0.8306966909113422,
+    "residential_assets_value": 0.013589107993453304,
+    "commercial_assets_value": 0.013866066289586846,
+    "luxury_assets_value": 0.01453618131491313,
+    "bank_asset_value": 0.011880682320954922
+  },
+  "metrics": {
+    "accuracy": 0.9812646370023419,
+    "roc_auc": 0.9985890282369266,
+    "f1_score": 0.9849624060150376
+  },
+  "benchmarks": {
+    "mean_income": 5059123.9166081045,
+    "mean_loan_amount": 15133450.456781447,
+    "mean_cibil": 599.9360505973295,
+    "median_cibil": 600.0
+  }
+}
